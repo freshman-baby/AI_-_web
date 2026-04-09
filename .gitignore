@@ -1,8 +1,13 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
 # Build and Release Folders
 bin-debug/
 bin-release/
 [Oo]bj/
-[Bb]in/
+[B]in/
 
 # Other files and folders
 .settings/
